@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+body{
+    background-color: white;
+}
+/* 
+npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch */
+https://www.figma.com/design/ugfIRxeaxHEtYSCctE9l2e/Positivus-Landing-Page-Design--Community-?node-id=330-762&t=4ialKTt2zpjjcgsx-0
+
+figma.com/design/cUvbqyRIBkE84BlmFkeDqX/E-commerce-Website-Template--Freebie---Community-
